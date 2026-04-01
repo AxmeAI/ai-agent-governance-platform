@@ -1,0 +1,63 @@
+{
+  "scenario_id": "agent-governance.demo.v1",
+  "title": "AI agent governance platform - fleet visibility, policies, kill switch",
+  "description": "Register agents, collect heartbeats, enforce policies, monitor a dashboard, and trigger kill switches across your entire agent fleet.",
+
+  "agents": [
+    {
+      "role": "data_analyst",
+      "address": "gov-data-analyst",
+      "display_name": "Data Analyst Agent",
+      "delivery_mode": "stream",
+      "create_if_missing": true
+    },
+    {
+      "role": "report_generator",
+      "address": "gov-report-generator",
+      "display_name": "Report Generator Agent",
+      "delivery_mode": "stream",
+      "create_if_missing": true
+    },
+    {
+      "role": "code_reviewer",
+      "address": "gov-code-reviewer",
+      "display_name": "Code Reviewer Agent",
+      "delivery_mode": "stream",
+      "create_if_missing": true
+    }
+  ],
+
+  "workflow": {
+    "steps": [
+      {
+        "step_id": "analyze_data",
+        "tool_id": "tool.agent.task.v1",
+        "assigned_to": "data_analyst",
+        "step_deadline_seconds": 120
+      },
+      {
+        "step_id": "generate_report",
+        "tool_id": "tool.agent.task.v1",
+        "assigned_to": "report_generator",
+        "step_deadline_seconds": 120
+      },
+      {
+        "step_id": "review_code",
+        "tool_id": "tool.agent.task.v1",
+        "assigned_to": "code_reviewer",
+        "step_deadline_seconds": 120
+      }
+    ]
+  },
+
+  "intent": {
+    "type": "intent.governance.fleet_task.v1",
+    "payload": {
+      "task": "quarterly-audit",
+      "fleet_size": 3,
+      "policy": "cost-cap-100",
+      "require_heartbeat": true
+    },
+    "max_delivery_attempts": 3
+  }
+}
