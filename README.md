@@ -63,6 +63,10 @@ AXME provides a governance layer that sits between your agents and the outside w
               to all agents via AXP protocol
 ```
 
+![Agent Mesh Dashboard](mesh-dashboard.png)
+
+![Agent Mesh Policies](mesh-policies.png)
+
 ### What you get
 
 | Feature | What it does |
