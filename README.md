@@ -47,21 +47,25 @@ AXME provides a governance layer that sits between your agents and the outside w
                           AXME Agent Mesh
                     +--------------------------+
                     |                          |
- Register  ------> |  Agent Registry          |
+ Register  ------>  |  Agent Registry          |
                     |  - fleet inventory       |
- Heartbeat ------> |  - health monitoring     |
+ Heartbeat ------>  |  - health monitoring     |
                     |  - cost tracking         |
- Policy    ------> |  - tool permissions      |
+ Policy    ------>  |  - tool permissions      |
                     |  - approval thresholds   |
- Kill      ------> |  - kill switch           |
+ Kill      ------>  |  - kill switch           |
                     |  - audit trail           |
- Dashboard ------> |  - real-time dashboard   |
+ Dashboard ------>  |  - real-time dashboard   |
                     |                          |
                     +--------------------------+
                               |
               Delivers governance intents
               to all agents via AXP protocol
 ```
+
+![Agent Mesh Dashboard](mesh-dashboard.png)
+
+![Agent Mesh Policies](mesh-policies.png)
 
 ### What you get
 
