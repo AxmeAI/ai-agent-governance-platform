@@ -3,7 +3,7 @@
 You deployed 30 agents but can't answer basic questions about any of them. Which ones are running right now? How much have they spent today? Has any of them accessed a tool it shouldn't have? AXME is a governance platform for production AI agents.
 
 > **Alpha** - Built with [AXME](https://github.com/AxmeAI/axme) (AXP Intent Protocol).
-> [cloud.axme.ai](https://cloud.axme.ai) - [hello@axme.ai](mailto:hello@axme.ai)
+> [cloud.axme.ai](https://cloud.axme.ai) - [contact@axme.ai](mailto:contact@axme.ai)
 
 ---
 
